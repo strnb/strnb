@@ -35,7 +35,7 @@ int main() {
 
 ### Проекты
 
-### 🚀 Проекты
+###  Проекты
 
 | Проект | Описание | Технологии | Статус |
 | :--- | :--- | :--- | :---: |
@@ -43,8 +43,6 @@ int main() {
 | **[RLSvps](https://github.com/strnb/RLSvps)** | Кроссплатформенное приложение для управления и настройки VPN-конфигураций | Python, Flet, WireGuard / Xray API | `В разработке` |
 | **[GradientProject](https://github.com/strnb/GradientProject/tree/main)** | Высокопроизводительное клиент-серверное DLP/вычислительное приложение на кастомном TCP-протоколе (SHA-256, RBAC, математическая оптимизация)| C++20, Qt 6, PostgreSQL 17, CMake, Docker | `Завершён` |
 | **[CoreTCP](https://github.com/strnb/CoreTCP)** | Контейнеризованный Qt/C++ TCP-сервер с гибкой настройкой маршрутизации | C++, Qt5, Docker| `Завершён` |
-
-
 
 ### Как со мной связаться
 
