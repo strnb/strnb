@@ -9,7 +9,7 @@ int main() {
 }
 ```
 
-Всем привет, я студент Московского Политехнического Университета по специальности Информационная Безопасность.Увлекаюсь **сетевыми технологиями**, **информационной безопасностью** и **разработкой декстопных приложений**. 
+Студент Московского Политехнического Университета (направление «Информационная безопасность»). Занимаюсь сетевыми технологиями, оценкой защищённости и разработкой десктопных приложений на C++ и Python. Участвую в CTF в составе команды [perimeter](https://ctftime.org/team/443226). 
 
 ---
 
@@ -22,29 +22,54 @@ int main() {
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white)
 
-* **Безопасность и Оценка защищенности:** Kali Linux, Nmap, Ffuf, PortSwigger Academy, OSINT, DLP, OWASP JuiceShop
-* **Языки программирования:** C++, Python
-* **Сети и VPS:** Cisco PacketTracer, Cisco NetAcad, WireGuard, AmneziaWG, Xray, Wireshark, Docker, Ubuntu Server, Split Tunneling, iptables/ufw
-* **Протоколы, с которыми работал:** WireGuard, AmneziaWG, Hysteria 2, Xray (VLESS / Reality)
-* **Фреймворки & Библиотеки:** Qt5, Qt6, Flet, SQLite / PostgreSQL
-* **Инструменты:** Git, Bash, Oracle VirtualBox, Termux, Docker Compose
+## Навыки
+
+**Информационная безопасность**
+Оценка защищённости веб-приложений и сетей (Nmap, ffuf, Kali Linux), OSINT, DLP, CTF
+
+**Сети и администрирование**
+Cisco Packet Tracer (Cisco NetAcad), Wireshark, iptables / ufw, split tunneling, Ubuntu Server, администрирование Windows (университетская программа)
+
+**VPN и туннелирование**
+WireGuard, AmneziaWG, Xray (VLESS / Reality), Hysteria 2
+
+**Разработка**
+C++ (C++20), Python, Qt 5 / Qt 6, Flet, SQLite, PostgreSQL, HTML / CSS / JavaScript
+
+**Инструменты**
+Git, Bash, Docker, Docker Compose, VirtualBox, Termux
 
 ---
 
 ### Проекты
 
-###  Проекты
-
-| Проект | Описание | Технологии | Статус |
+| Проект | Описание | Стек | Статус |
 | :--- | :--- | :--- | :---: |
-| **[Perimeter](https://github.com/strnb/perimeter)** | Единая локальная DevSecOps-платформа для комплексного аудита безопасности, поиска секретов (DLP), сканирования инфраструктуры и генерации отчётов | Python, Flet UI, YARA, Network Scanners, PDF Report generator | `Завершен v1 `|
-| **[RLSvps](https://github.com/strnb/RLSvps)** | Кроссплатформенное приложение для управления и настройки VPN-конфигураций | Python, Flet, WireGuard / Xray API | `В разработке` |
-| **[GradientProject](https://github.com/strnb/GradientProject/tree/main)** | Высокопроизводительное клиент-серверное DLP/вычислительное приложение на кастомном TCP-протоколе (SHA-256, RBAC, математическая оптимизация)| C++20, Qt 6, PostgreSQL 17, CMake, Docker | `Завершён` |
-| **[CoreTCP](https://github.com/strnb/CoreTCP)** | Контейнеризованный Qt/C++ TCP-сервер с гибкой настройкой маршрутизации | C++, Qt5, Docker| `Завершён` |
+| [**Perimeter**](https://github.com/strnb/perimeter) | Локальная DevSecOps-платформа: аудит безопасности, поиск секретов (DLP), сканирование инфраструктуры, генерация PDF-отчётов | Python, Flet, YARA, сетевые сканеры | v1 завершена |
+| [**GradientProject**](https://github.com/strnb/GradientProject/tree/main) | Клиент-серверное приложение на собственном TCP-протоколе: аутентификация (SHA-256), ролевая модель доступа (RBAC), вычислительные задачи оптимизации | C++20, Qt 6, PostgreSQL 17, CMake, Docker | Завершён |
+| [**CoreTCP**](https://github.com/strnb/CoreTCP) | Контейнеризованный TCP-сервер на Qt/C++ с гибкой настройкой маршрутизации | C++, Qt 5, Docker | Завершён |
+| [**RLSvps**](https://github.com/strnb/RLSvps) | Кроссплатформенное приложение для управления и настройки VPN-конфигураций | Python, Flet, WireGuard / Xray API | В разработке |
+| [**Веб-сайт** ](https://github.com/strnb/Web_RichStreetFood) | Учебный проект: вёрстка и интерактивность без фреймворков | HTML, CSS, JavaScript | Продолжаю обучение |
+
+---
+
+
+## CTF
+
+Участник команды по спортивной информационной безопасности CTF.
+[Команда}(https://ctftime.org/team/443226)
+
+Регулярная практика: [PortSwigger Web Security Academy](https://portswigger.net/web-security), OWASP Juice Shop.
+
+---
+
+## Образование
+
+**Московский Политехнический Университет** — Информационная безопасность - 2 курс
+
+---
 
 ### Как со мной связаться
-
-* **Telegram:** [@Dalanhavefun](https://t.me/Dalanhavefun)
-* **Email:** `ktotiboti@gmail.com`
+[![Telegram](https://img.shields.io/badge/Telegram-@Dalanhavefun-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Dalanhavefun)
+[![Email](https://img.shields.io/badge/Email-ktotiboti@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ktotiboti@gmail.com)
