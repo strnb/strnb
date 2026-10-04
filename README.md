@@ -57,8 +57,7 @@ Git, Bash, Docker, Docker Compose, VirtualBox, Termux
 
 ## CTF
 
-Участник команды по спортивной информационной безопасности CTF.
-[Команда}(https://ctftime.org/team/443226)
+Участник команды по спортивной информационной безопасности CTF. [Команда](https://ctftime.org/team/443226)
 
 Регулярная практика: [PortSwigger Web Security Academy](https://portswigger.net/web-security), OWASP Juice Shop.
 
