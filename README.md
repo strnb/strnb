@@ -18,14 +18,14 @@
 
 ### Проекты
 
-| Проект | Что это | Стек | Статус |
+| Проект | Что внутри | Стек | Статус |
 | :--- | :--- | :--- | :---: |
-| [**perimeter**](https://github.com/strnb/perimeter) | CLI-аудит: секреты в файлах и истории git, сканер портов, OSINT, web-проверки, vault, PDF и SARIF для CI | Python, YARA, httpx | v1.0.0 |
-| [**Zapret_upgraded**](https://github.com/strnb/Zapret_upgraded) | Обход DPI для Windows: служба с автозапуском, трей, 21 стратегия, установщик и релизы по тегам | Batch, C#, WinDivert | активен |
-| [**GradientProject**](https://github.com/strnb/GradientProject/tree/main) | Qt-клиент и TCP-сервер: SHA-256, Виженер, RBAC, PostgreSQL 17, градиентный спуск и сплайны, Google Test | C++17, Qt 6, Docker | завершён |
-| [**CoreTCP**](https://github.com/strnb/CoreTCP) | TCP-сервер общего списка: до 4 клиентов, broadcast, `/add` / `/remove` / `/finish` | C++17, Winsock / POSIX | завершён |
-| [**IP_BOT**](https://github.com/strnb/IP_BOT) | Telegram-бот: локальный и внешний IP, MAC хоста, история запросов в PostgreSQL | Python, aiogram 3 | завершён |
-| [**Web_RichStreetFood**](https://github.com/strnb/Web_RichStreetFood) | Сайт доставки: 30 блюд из API, заказ и история заказов, адаптивный лендинг | HTML, CSS, JS, Bootstrap | учебный |
+| [**perimeter**](https://github.com/strnb/perimeter) | CLI-аудит в семи командах: `dlp`, `scan`, `osint`, `web`, `rev`, `vault`, `report`<br>• DLP ищет секреты в файлах и в истории git, учитывает `.dlpignore`<br>• сканер портов с определением сервисов, WHOIS, DNS и проверка утечек<br>• web-проверки на стенде DVWA, CTF rev/pwn через встроенный ctfkit<br>• PDF-отчёты и SARIF с baseline для CI<br>• 10 200 строк Python, 7 наборов тестов, CI на Ubuntu и Windows | Python, YARA, httpx | v1.0.0 |
+| [**Zapret_upgraded**](https://github.com/strnb/Zapret_upgraded) | Сборка zapret для Windows на базе Flowseal 1.9.9d<br>• 21 стратегия обхода DPI с выбором из меню<br>• служба с автозапуском и C#-трей в панели задач<br>• установщик и релизы по тегам: GitHub Actions собирает архив и SHA256SUMS<br>• PowerShell-тесты на 38 КБ | Batch, C#, WinDivert | активен |
+| [**GradientProject**](https://github.com/strnb/GradientProject/tree/main) | Клиент на Qt 6, TCP-сервер и PostgreSQL 17 в Docker<br>• SHA-256 и шифр Виженера, роли и RBAC<br>• градиентный спуск, сплайны, расчёт MSE<br>• пять таблиц: users, user_logs, error_logs, algorithm_history, test_results<br>• 72 теста Google Test<br>• рабочий код в ветке `main`, дефолтная `main-legacy` — старая версия | C++17, Qt 6, Docker | завершён |
+| [**CoreTCP**](https://github.com/strnb/CoreTCP) | Многопоточный TCP-сервер общего списка на порту 80<br>• до четырёх клиентов одновременно<br>• команды `/add`, `/remove`, `/finish`, изменения рассылаются всем<br>• один код на POSIX и Winsock | C++17, сокеты | завершён |
+| [**IP_BOT**](https://github.com/strnb/IP_BOT) | Telegram-бот на aiogram 3<br>• локальный и внешний IP, MAC-адрес хоста<br>• история пяти последних запросов в PostgreSQL, вывод в Markdown<br>• юнит systemd для запуска на VPS | Python, aiogram 3 | завершён |
+| [**Web_RichStreetFood**](https://github.com/strnb/Web_RichStreetFood) | Сайт доставки на чистом JavaScript<br>• 30 блюд из API Московского Политеха<br>• корзина в localStorage и оформление заказа<br>• история заказов с редактированием и удалением<br>• отдельный адаптивный лендинг на Bootstrap 5 | HTML, CSS, JS | учебный |
 
 ---
 
