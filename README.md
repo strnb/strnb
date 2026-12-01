@@ -20,7 +20,7 @@
 
 | Проект | Что это | Стек | Статус |
 | :--- | :--- | :--- | :---: |
-| [**perimeter**](https://github.com/strnb/perimeter) | CLI-аудит: секреты в файлах и истории git, сканер портов, OSINT, web-проверки, vault, PDF и SARIF для CI | Python, YARA, httpx | [v1.0.0](https://github.com/strnb/perimeter/releases/tag/v1.0.0) |
+| [**perimeter**](https://github.com/strnb/perimeter) | CLI-аудит: секреты в файлах и истории git, сканер портов, OSINT, web-проверки, vault, PDF и SARIF для CI | Python, YARA, httpx | v1.0.0 |
 | [**Zapret_upgraded**](https://github.com/strnb/Zapret_upgraded) | Обход DPI для Windows: служба с автозапуском, трей, 21 стратегия, установщик и релизы по тегам | Batch, C#, WinDivert | активен |
 | [**GradientProject**](https://github.com/strnb/GradientProject/tree/main) | Qt-клиент и TCP-сервер: SHA-256, Виженер, RBAC, PostgreSQL 17, градиентный спуск и сплайны, Google Test | C++17, Qt 6, Docker | завершён |
 | [**CoreTCP**](https://github.com/strnb/CoreTCP) | TCP-сервер общего списка: до 4 клиентов, broadcast, `/add` / `/remove` / `/finish` | C++17, Winsock / POSIX | завершён |
