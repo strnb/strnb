@@ -1,12 +1,14 @@
 # Привет, я strnb
 
-**Информационная безопасность · Python / C++ · сети, аудит, CTF**
+**Информационная безопасность · Python / C++ / Kotlin · сети, аудит, CTF**
 
 Студент Московского Политехнического университета («Информационная
 безопасность», 2 курс). Делаю инструменты для аудита защищённости, разбираю
-сетевые протоколы и играю в CTF за команду
+сетевые протоколы, пишу под Android и играю в CTF за команду
 [«Периметр»](https://ctftime.org/team/443226).
 
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
@@ -20,6 +22,7 @@
 
 | Проект | Что внутри | Стек | Статус |
 | :--- | :--- | :--- | :---: |
+| [**pocket-koan**](https://github.com/strnb/pocket-koan) | Агент для Android прямо на телефоне, на подписке OpenCode: без ПК и сервера<br>• чат со стримингом, вложения, Markdown и LaTeX, ответ не теряется при уходе из чата<br>• проекты, чаты и файлы в Room, запись только внутри папки проекта (`PathGuard`)<br>• Python 3 + SymPy на устройстве, Word и PDF, встроенный просмотр<br>• ключ API в Android Keystore, исключён из бэкапов<br>• подписанный APK 36,5 МБ (arm64, Android 8.0+), CI и тесты | Kotlin, Compose, Room, Chaquopy | v0.1.1 |
 | [**perimeter**](https://github.com/strnb/perimeter) | CLI-аудит в семи командах: `dlp`, `scan`, `osint`, `web`, `rev`, `vault`, `report`<br>• DLP ищет секреты в файлах и в истории git, учитывает `.dlpignore`<br>• сканер портов с определением сервисов, WHOIS, DNS и проверка утечек<br>• web-проверки на стенде DVWA, CTF rev/pwn через встроенный ctfkit<br>• PDF-отчёты и SARIF с baseline для CI<br>• 10 200 строк Python, 7 наборов тестов, CI на Ubuntu и Windows | Python, YARA, httpx | v1.0.0 |
 | [**Zapret_upgraded**](https://github.com/strnb/Zapret_upgraded) | Сборка zapret для Windows на базе Flowseal 1.9.9d<br>• 21 стратегия обхода DPI с выбором из меню<br>• служба с автозапуском и C#-трей в панели задач<br>• установщик и релизы по тегам: GitHub Actions собирает архив и SHA256SUMS<br>• PowerShell-тесты на 38 КБ | Batch, C#, WinDivert | активен |
 | [**GradientProject**](https://github.com/strnb/GradientProject/tree/main) | Клиент на Qt 6, TCP-сервер и PostgreSQL 17 в Docker<br>• SHA-256 и шифр Виженера, роли и RBAC<br>• градиентный спуск, сплайны, расчёт MSE<br>• пять таблиц: users, user_logs, error_logs, algorithm_history, test_results<br>• 72 теста Google Test<br>• рабочий код в ветке `main`, дефолтная `main-legacy` — старая версия | C++17, Qt 6, Docker | завершён |
@@ -32,7 +35,10 @@
 ### CTF и writeups
 
 - Команда [«Периметр»](https://ctftime.org/team/443226): 23 события в сезоне 2026, 30-е место по России.
-- [Writeup: dead-air](https://github.com/strnb/writeups/blob/main/HICyberCON2026/writeup_dead-air.md) — HICyberCON 2026, forensics/stego: два канала в WAV, Морзе, текст в спектрограмме, Виженер по модулю 37.
+- [**writeups**](https://github.com/strnb/writeups) — разборы задач:
+  [dead-air](https://github.com/strnb/writeups/blob/main/HICyberCON2026/writeup_dead-air.md)
+  с HICyberCON 2026, forensics/stego: два канала в WAV, Морзе, текст в
+  спектрограмме, Виженер по модулю 37.
 - Практика: PortSwigger Web Security Academy, OWASP Juice Shop.
 
 ---
@@ -41,8 +47,9 @@
 
 **Безопасность:** оценка защищённости веб-приложений и сетей (Nmap, ffuf, Kali), OSINT, DLP, CTF.
 **Сети:** Wireshark, iptables / ufw, Ubuntu Server, Cisco Packet Tracer, WireGuard / AmneziaWG / Xray.
-**Разработка:** C++17/20, Python, Qt 6, SQLite, PostgreSQL, HTML / CSS / JavaScript.
-**Инструменты:** Git, Bash, Docker, Docker Compose, VirtualBox, Termux.
+**Разработка:** Kotlin / Jetpack Compose, Android (Room, Keystore, Chaquopy),
+C++17/20, Python, Qt 6, SQLite, PostgreSQL, HTML / CSS / JavaScript.
+**Инструменты:** Git, Gradle, Bash, Docker, Docker Compose, VirtualBox, Termux.
 
 ---
 
